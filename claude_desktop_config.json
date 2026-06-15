@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "notes": {
+      "command": "H:\\_r_d\\Proektnaya\\hw16-notes-mcp\\.venv\\Scripts\\python.exe",
+      "args": [
+        "H:\\_r_d\\Proektnaya\\hw16-notes-mcp\\server.py"
+      ],
+      "env": {
+        "NOTES_DB_PATH": "C:\\Users\\taran\\notes-mcp.db"
+      }
+    }
+  }
+}
